@@ -7,4 +7,5 @@
 Available yle_tf plugins are listed below:
 
 * [yle_tf-aws_assume_role](https://github.com/Yleisradio/yle_tf-aws_assume_role)
+* [yle_tf-landscape](https://github.com/Yleisradio/yle_tf-landscape)
 
