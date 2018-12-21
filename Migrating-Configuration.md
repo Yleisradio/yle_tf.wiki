@@ -1,6 +1,8 @@
 ## 🚧 Under Construction  🚧 
 
-### ❗️ _This page is work in progress. The feature is not ready nor released._
+### ❗️ _This is still work in progress. The feature is not released._
+
+Comments are very welcome in the [pull request](https://github.com/Yleisradio/yle_tf/pull/18).
 
 ## Backend configuration
 
