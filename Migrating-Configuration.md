@@ -11,7 +11,7 @@ The new format allows using basically all backends and their options that Terraf
 
 In essence all but the `type` key from the `backend:` block should be moved under the `<type>:` block. Some keys must be renamed.
 
-YleTf warns and displays the migrated configuration if it finds that old backend configuration is used. If you are not sure from where the configuration comes, run `tf <env> _config --debug` for hints.
+YleTf warns and displays the migrated configuration if it finds that old backend configuration is used. You can run `tf <env> _config --debug` for more details how the configuration is built.
 
 ### file backend
 
