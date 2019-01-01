@@ -1,8 +1,12 @@
-## 🚧 Under Construction  🚧 
+## ❗️ _The feature is still only release as 1.1.0.rc1_
 
-### ❗️ _This is still work in progress. The feature is not released._
+To test, you can install the pre-release version:
 
-Comments are very welcome in the [pull request](https://github.com/Yleisradio/yle_tf/pull/18).
+```
+gem install yle_tf --version 1.1.0.rc1
+```
+
+Comments are very welcome for example in the [pull request](https://github.com/Yleisradio/yle_tf/pull/18).
 
 ## Backend configuration
 
